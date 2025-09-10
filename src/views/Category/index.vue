@@ -164,7 +164,6 @@ const getImgUrls = async () => {
       }
     ]
   }
-  console.log(imgUrls.value);
 }
 onMounted(() => {
   getImgUrls()
